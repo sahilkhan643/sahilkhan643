@@ -113,9 +113,10 @@ Aspiring Software Engineer | Java Backend & Full-Stack Developer
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sahilkhan643&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilkhan643&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahilkhan643&theme=tokyonight" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahilkhan643&theme=tokyonight" alt="Top Languages"/>
 </p>
+
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=sahilkhan643&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
